@@ -2,7 +2,7 @@
 
 買った物・使っている物・手放した物を整理するための、無料・広告なしのアプリです。
 
-**配布版：1.2.3** / Android code 7。[Windows版ZIP](https://github.com/MD0616/MD_Tools/releases/latest/download/MD_ItemManage-Windows-x64.zip) ・ [全リリース・更新履歴](https://github.com/MD0616/MD_Tools/releases)
+**配布版：1.2.4** / Android code 8。[Windows版ZIP](https://github.com/MD0616/MD_Tools/releases/latest/download/MD_ItemManage-Windows-x64.zip) ・ [全リリース・更新履歴](https://github.com/MD0616/MD_Tools/releases)
 
 ## Androidの更新・インストール
 
@@ -17,8 +17,16 @@
 - 数量・セット購入、複数カテゴリ、写真
 - カテゴリに応じた履歴入力と紐づけ
 - 購入額・売却額の集計、処分・紛失の整理
+- 品名や分類などを長押しして選択・コピー（Android）。品の画面は写真または「詳細」で開きます。
+
+Androidで品名全体をコピーするには、文字を長押し → 必要に応じて「すべて選択」 → 「コピー」と操作します。英語表示では `Select all` → `Copy` です。[詳しい操作手順](GUIDE.md#品名などを選択してコピーする)
 
 ## 実際の画面
+
+<img src="assets/screenshots/android-selection-light-1.2.4.png" alt="Android 16・ライト配色の持ちもの一覧で品名全体を選択し、Copyメニューを表示した画面" width="300">
+<img src="assets/screenshots/android-selection-dark-1.2.4.png" alt="Android 16・ダーク配色のホームで品名を選択し、CopyとSelect allメニューを表示した画面" width="300">
+
+**1.2.4／Android 16エミュレーター**での実操作画面。左（上）はライト配色の一覧で品名全体を選択、右（下）はダーク配色のホームをスクロールした後の長押しです。架空の試験データを使用しています。選択メニューの言語・項目は端末によって異なります。
 
 <img src="assets/screenshots/android-home.png" alt="Androidのホーム・購入集計（空の記録）" width="300">
 

@@ -77,12 +77,12 @@
     },
     "MD_ItemManage": {
       "applicationId": "com.companyname.md_itemmanage",
-      "version": "1.2.3",
-      "versionCode": 7,
+      "version": "1.2.4",
+      "versionCode": 8,
       "asset": {
         "name": "MD_ItemManage-Android-Update.apk",
-        "bytes": 46070659,
-        "sha256": "578f9006ff4b80830227c26ee2c0d04527edfdcaf8550a62e5d75cf90eb5831c",
+        "bytes": 46074755,
+        "sha256": "48d4f5e657700edfb1624c376f481abd8273f7d699844f2de6b007f92ea1c657",
         "certificateSha256": "a80831dda1092e1f4ab5ad8c773e8d8c12733ba0e7caa662adbce8c0cf0a6355",
         "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_ItemManage-Android-Update.apk"
       }
@@ -114,15 +114,15 @@
   },
   "bundle": {
     "name": "MD_Tools-Android-Update.zip",
-    "bytes": 319999423,
-    "sha256": "f88d274ef0171c2b8d0294f541c781d1b949e7af6741dbd93ef9d3593a06d1f9",
+    "bytes": 320003519,
+    "sha256": "909feb2320897f6137f646a0db45bcde2a202b40be911cc1280edd810e1f4fb9",
     "apps": 9,
     "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Tools-Android-Update.zip"
   },
   "obtainium": {
     "name": "MD_Tools-Obtainium.json",
     "bytes": 6247,
-    "sha256": "fa510da196907268690302e9208a797fd431b93e5411de41137ee87ab5024824",
+    "sha256": "4e0828391e55e5b6ee53c1600f4cbccb8a8bf7d0a3f487fb3b903593fbc28503",
     "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Tools-Obtainium.json"
   }
 }

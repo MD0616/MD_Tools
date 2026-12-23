@@ -163,21 +163,21 @@
       ]
     },
     "MD_ItemManage": {
-      "version": "1.2.3",
-      "versionCode": 7,
+      "version": "1.2.4",
+      "versionCode": 8,
       "applicationId": "com.companyname.md_itemmanage",
       "assets": [
         {
           "platform": "Windows-x64",
           "name": "MD_ItemManage-Windows-x64.zip",
-          "bytes": 69466078,
-          "sha256": "f10eab129ddef31d8b2b8ee0bd1d42c27853fd2c1ec7b5dc9fa8395dfd754961"
+          "bytes": 69466282,
+          "sha256": "4538db9792f425c6c6a3703946d4efe60663ba8bc9de28398b824e57f24a1f33"
         },
         {
           "platform": "Android",
           "name": "MD_ItemManage-Android.apk",
-          "bytes": 46074755,
-          "sha256": "e9cf128c0348ecc6cf520875fdeaf0c38511bd9d948f50452dd0e1e6aa6aa75c",
+          "bytes": 46078851,
+          "sha256": "6436548eead8bbb22859844a0108a6420905c43c0109f6b1b8448fae238e766e",
           "signing": "production",
           "certificateSha256": "63fae4f6f78e0a899986ab7dc234d929c68ac3ea12345b7095b609726406b843"
         }
@@ -205,5 +205,5 @@
       ]
     }
   },
-  "verifiedAt": "2026-12-23T10:37:23.821906+00:00"
+  "verifiedAt": "2026-12-23T16:01:03.402940+00:00"
 }

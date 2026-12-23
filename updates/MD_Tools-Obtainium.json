@@ -101,7 +101,7 @@
     "author": "MD0616",
     "name": "MD_ItemManage",
     "installedVersion": null,
-    "latestVersion": "1.2.3",
+    "latestVersion": "1.2.4",
     "apkUrls": "[[\"MD_ItemManage-Android-Update.apk\", \"https://github.com/MD0616/MD_Tools/releases/latest/download/MD_ItemManage-Android-Update.apk\"]]",
     "preferredApkIndex": 0,
     "additionalSettings": "{\"appId\": \"com.companyname.md_itemmanage\", \"appName\": \"MD_ItemManage\", \"defaultPseudoVersioningMethod\": \"ETag\"}",
