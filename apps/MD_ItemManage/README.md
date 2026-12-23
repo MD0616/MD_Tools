@@ -2,7 +2,15 @@
 
 買った物・使っている物・手放した物を整理するための、無料・広告なしのアプリです。
 
-**配布版：1.2.3** / Android code 7。[Windows版ZIP](https://github.com/MD0616/MD_Tools/releases/latest/download/MD_ItemManage-Windows-x64.zip) ・ [Android版APK](https://github.com/MD0616/MD_Tools/releases/latest/download/MD_ItemManage-Android.apk) ・ [全リリース・更新履歴](https://github.com/MD0616/MD_Tools/releases)
+**配布版：1.2.3** / Android code 7。[Windows版ZIP](https://github.com/MD0616/MD_Tools/releases/latest/download/MD_ItemManage-Windows-x64.zip) ・ [全リリース・更新履歴](https://github.com/MD0616/MD_Tools/releases)
+
+## Androidの更新・インストール
+
+**今までのMD版を使っている方は、アプリを削除しないでください。** [従来版の更新用APK](https://github.com/MD0616/MD_Tools/releases/latest/download/MD_ItemManage-Android-Update.apk)で上書き更新します。同じ旧署名の従来版が対象で、通常の更新にバックアップの書き出し・再取込は必要ありません。
+
+[9アプリまとめて取得](https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Tools-Android-Update.zip) ・ [Obtainiumでまとめて更新する手順](../../guides/INSTALL.md)
+
+これから使う方・今回のGitHub公開版を既に入れた方は、[新規・公開版の更新用APK](https://github.com/MD0616/MD_Tools/releases/latest/download/MD_ItemManage-Android.apk)を使ってください。従来版用のAPKやObtainium設定とは署名が異なります。
 
 ## できること
 

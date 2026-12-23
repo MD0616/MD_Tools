@@ -1,0 +1,146 @@
+[
+  {
+    "id": "com.companyname.md_fishing",
+    "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Fishing-Android-Update.apk",
+    "author": "MD0616",
+    "name": "MD_Fishing",
+    "installedVersion": null,
+    "latestVersion": "1.5.4",
+    "apkUrls": "[[\"MD_Fishing-Android-Update.apk\", \"https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Fishing-Android-Update.apk\"]]",
+    "preferredApkIndex": 0,
+    "additionalSettings": "{\"appId\": \"com.companyname.md_fishing\", \"appName\": \"MD_Fishing\", \"defaultPseudoVersioningMethod\": \"ETag\"}",
+    "overrideSource": "DirectAPKLink",
+    "allowIdChange": false,
+    "categories": [
+      "MD Tools"
+    ]
+  },
+  {
+    "id": "com.companyname.mdswimrecote",
+    "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD-SwimRecote-Android-Update.apk",
+    "author": "MD0616",
+    "name": "MD-SwimRecote",
+    "installedVersion": null,
+    "latestVersion": "1.3.0",
+    "apkUrls": "[[\"MD-SwimRecote-Android-Update.apk\", \"https://github.com/MD0616/MD_Tools/releases/latest/download/MD-SwimRecote-Android-Update.apk\"]]",
+    "preferredApkIndex": 0,
+    "additionalSettings": "{\"appId\": \"com.companyname.mdswimrecote\", \"appName\": \"MD-SwimRecote\", \"defaultPseudoVersioningMethod\": \"ETag\"}",
+    "overrideSource": "DirectAPKLink",
+    "allowIdChange": false,
+    "categories": [
+      "MD Tools"
+    ]
+  },
+  {
+    "id": "com.mdtools.novel",
+    "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Novel-Android-Update.apk",
+    "author": "MD0616",
+    "name": "MD_Novel",
+    "installedVersion": null,
+    "latestVersion": "0.9.5",
+    "apkUrls": "[[\"MD_Novel-Android-Update.apk\", \"https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Novel-Android-Update.apk\"]]",
+    "preferredApkIndex": 0,
+    "additionalSettings": "{\"appId\": \"com.mdtools.novel\", \"appName\": \"MD_Novel\", \"defaultPseudoVersioningMethod\": \"ETag\"}",
+    "overrideSource": "DirectAPKLink",
+    "allowIdChange": false,
+    "categories": [
+      "MD Tools"
+    ]
+  },
+  {
+    "id": "com.companyname.md_kakeibo",
+    "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Kakeibo-Android-Update.apk",
+    "author": "MD0616",
+    "name": "MD_Kakeibo",
+    "installedVersion": null,
+    "latestVersion": "1.1.2",
+    "apkUrls": "[[\"MD_Kakeibo-Android-Update.apk\", \"https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Kakeibo-Android-Update.apk\"]]",
+    "preferredApkIndex": 0,
+    "additionalSettings": "{\"appId\": \"com.companyname.md_kakeibo\", \"appName\": \"MD_Kakeibo\", \"defaultPseudoVersioningMethod\": \"ETag\"}",
+    "overrideSource": "DirectAPKLink",
+    "allowIdChange": false,
+    "categories": [
+      "MD Tools"
+    ]
+  },
+  {
+    "id": "com.mdtools.mdscript",
+    "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Script-Android-Update.apk",
+    "author": "MD0616",
+    "name": "MD_Script",
+    "installedVersion": null,
+    "latestVersion": "0.8.2",
+    "apkUrls": "[[\"MD_Script-Android-Update.apk\", \"https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Script-Android-Update.apk\"]]",
+    "preferredApkIndex": 0,
+    "additionalSettings": "{\"appId\": \"com.mdtools.mdscript\", \"appName\": \"MD_Script\", \"defaultPseudoVersioningMethod\": \"ETag\"}",
+    "overrideSource": "DirectAPKLink",
+    "allowIdChange": false,
+    "categories": [
+      "MD Tools"
+    ]
+  },
+  {
+    "id": "com.companyname.md_memary",
+    "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Memary-Android-Update.apk",
+    "author": "MD0616",
+    "name": "MD_Memary",
+    "installedVersion": null,
+    "latestVersion": "1.2.2",
+    "apkUrls": "[[\"MD_Memary-Android-Update.apk\", \"https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Memary-Android-Update.apk\"]]",
+    "preferredApkIndex": 0,
+    "additionalSettings": "{\"appId\": \"com.companyname.md_memary\", \"appName\": \"MD_Memary\", \"defaultPseudoVersioningMethod\": \"ETag\"}",
+    "overrideSource": "DirectAPKLink",
+    "allowIdChange": false,
+    "categories": [
+      "MD Tools"
+    ]
+  },
+  {
+    "id": "com.companyname.md_itemmanage",
+    "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_ItemManage-Android-Update.apk",
+    "author": "MD0616",
+    "name": "MD_ItemManage",
+    "installedVersion": null,
+    "latestVersion": "1.2.3",
+    "apkUrls": "[[\"MD_ItemManage-Android-Update.apk\", \"https://github.com/MD0616/MD_Tools/releases/latest/download/MD_ItemManage-Android-Update.apk\"]]",
+    "preferredApkIndex": 0,
+    "additionalSettings": "{\"appId\": \"com.companyname.md_itemmanage\", \"appName\": \"MD_ItemManage\", \"defaultPseudoVersioningMethod\": \"ETag\"}",
+    "overrideSource": "DirectAPKLink",
+    "allowIdChange": false,
+    "categories": [
+      "MD Tools"
+    ]
+  },
+  {
+    "id": "com.companyname.md_memo",
+    "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_MEMO-Android-Update.apk",
+    "author": "MD0616",
+    "name": "MD_MEMO",
+    "installedVersion": null,
+    "latestVersion": "1.0.3",
+    "apkUrls": "[[\"MD_MEMO-Android-Update.apk\", \"https://github.com/MD0616/MD_Tools/releases/latest/download/MD_MEMO-Android-Update.apk\"]]",
+    "preferredApkIndex": 0,
+    "additionalSettings": "{\"appId\": \"com.companyname.md_memo\", \"appName\": \"MD_MEMO\", \"defaultPseudoVersioningMethod\": \"ETag\"}",
+    "overrideSource": "DirectAPKLink",
+    "allowIdChange": false,
+    "categories": [
+      "MD Tools"
+    ]
+  },
+  {
+    "id": "com.mdtools.compare",
+    "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Compare-Android-Update.apk",
+    "author": "MD0616",
+    "name": "MD_Compare",
+    "installedVersion": null,
+    "latestVersion": "0.8.2",
+    "apkUrls": "[[\"MD_Compare-Android-Update.apk\", \"https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Compare-Android-Update.apk\"]]",
+    "preferredApkIndex": 0,
+    "additionalSettings": "{\"appId\": \"com.mdtools.compare\", \"appName\": \"MD_Compare\", \"defaultPseudoVersioningMethod\": \"ETag\"}",
+    "overrideSource": "DirectAPKLink",
+    "allowIdChange": false,
+    "categories": [
+      "MD Tools"
+    ]
+  }
+]

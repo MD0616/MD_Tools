@@ -1,0 +1,128 @@
+{
+  "releaseTag": "v2026.12.23",
+  "purpose": "update-existing-installation-without-uninstall",
+  "certificateSha256": "a80831dda1092e1f4ab5ad8c773e8d8c12733ba0e7caa662adbce8c0cf0a6355",
+  "apps": {
+    "MD_Fishing": {
+      "applicationId": "com.companyname.md_fishing",
+      "version": "1.5.4",
+      "versionCode": 11,
+      "asset": {
+        "name": "MD_Fishing-Android-Update.apk",
+        "bytes": 31884611,
+        "sha256": "92fa037eb00344a5e01b7ef05f6dbd28a342659f8755d894b398dd46aace95a9",
+        "certificateSha256": "a80831dda1092e1f4ab5ad8c773e8d8c12733ba0e7caa662adbce8c0cf0a6355",
+        "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Fishing-Android-Update.apk"
+      }
+    },
+    "MD-SwimRecote": {
+      "applicationId": "com.companyname.mdswimrecote",
+      "version": "1.3.0",
+      "versionCode": 6,
+      "asset": {
+        "name": "MD-SwimRecote-Android-Update.apk",
+        "bytes": 33493557,
+        "sha256": "a7b17c88c7c0c6a9a43244d13f63f86d8612f32eebf4c724e4c6ea9012e1fe02",
+        "certificateSha256": "a80831dda1092e1f4ab5ad8c773e8d8c12733ba0e7caa662adbce8c0cf0a6355",
+        "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD-SwimRecote-Android-Update.apk"
+      }
+    },
+    "MD_Novel": {
+      "applicationId": "com.mdtools.novel",
+      "version": "0.9.5",
+      "versionCode": 15,
+      "asset": {
+        "name": "MD_Novel-Android-Update.apk",
+        "bytes": 32966463,
+        "sha256": "8b15ceda6ca1a2458144450f88135c9be0d845dd38dfb06a14fa0f9349db9fd3",
+        "certificateSha256": "a80831dda1092e1f4ab5ad8c773e8d8c12733ba0e7caa662adbce8c0cf0a6355",
+        "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Novel-Android-Update.apk"
+      }
+    },
+    "MD_Kakeibo": {
+      "applicationId": "com.companyname.md_kakeibo",
+      "version": "1.1.2",
+      "versionCode": 10,
+      "asset": {
+        "name": "MD_Kakeibo-Android-Update.apk",
+        "bytes": 46245158,
+        "sha256": "4ffa0b2ba5c20a0ab880debdc27e25670856bd96f37d9d00c17f6350448fb151",
+        "certificateSha256": "a80831dda1092e1f4ab5ad8c773e8d8c12733ba0e7caa662adbce8c0cf0a6355",
+        "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Kakeibo-Android-Update.apk"
+      }
+    },
+    "MD_Script": {
+      "applicationId": "com.mdtools.mdscript",
+      "version": "0.8.2",
+      "versionCode": 10,
+      "asset": {
+        "name": "MD_Script-Android-Update.apk",
+        "bytes": 31195600,
+        "sha256": "a61af13d0f89edfc303ca855af6702dc78ac71f5b58d36063bcf4aab089cb73a",
+        "certificateSha256": "a80831dda1092e1f4ab5ad8c773e8d8c12733ba0e7caa662adbce8c0cf0a6355",
+        "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Script-Android-Update.apk"
+      }
+    },
+    "MD_Memary": {
+      "applicationId": "com.companyname.md_memary",
+      "version": "1.2.2",
+      "versionCode": 7,
+      "asset": {
+        "name": "MD_Memary-Android-Update.apk",
+        "bytes": 34147815,
+        "sha256": "27c0eefabcafa1083b613219eb4d7a79b34cd039323728dbba0ea6d493cfc9df",
+        "certificateSha256": "a80831dda1092e1f4ab5ad8c773e8d8c12733ba0e7caa662adbce8c0cf0a6355",
+        "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Memary-Android-Update.apk"
+      }
+    },
+    "MD_ItemManage": {
+      "applicationId": "com.companyname.md_itemmanage",
+      "version": "1.2.3",
+      "versionCode": 7,
+      "asset": {
+        "name": "MD_ItemManage-Android-Update.apk",
+        "bytes": 46070659,
+        "sha256": "578f9006ff4b80830227c26ee2c0d04527edfdcaf8550a62e5d75cf90eb5831c",
+        "certificateSha256": "a80831dda1092e1f4ab5ad8c773e8d8c12733ba0e7caa662adbce8c0cf0a6355",
+        "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_ItemManage-Android-Update.apk"
+      }
+    },
+    "MD_MEMO": {
+      "applicationId": "com.companyname.md_memo",
+      "version": "1.0.3",
+      "versionCode": 4,
+      "asset": {
+        "name": "MD_MEMO-Android-Update.apk",
+        "bytes": 32525231,
+        "sha256": "17b69973ad0dea2059a7fbb46bb95f813fa520257dfc262fe4d2561bfb558ca4",
+        "certificateSha256": "a80831dda1092e1f4ab5ad8c773e8d8c12733ba0e7caa662adbce8c0cf0a6355",
+        "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_MEMO-Android-Update.apk"
+      }
+    },
+    "MD_Compare": {
+      "applicationId": "com.mdtools.compare",
+      "version": "0.8.2",
+      "versionCode": 10,
+      "asset": {
+        "name": "MD_Compare-Android-Update.apk",
+        "bytes": 31453650,
+        "sha256": "671fa914250f2a841b50910cba7a5565b28312351408ea55504b20d47df05064",
+        "certificateSha256": "a80831dda1092e1f4ab5ad8c773e8d8c12733ba0e7caa662adbce8c0cf0a6355",
+        "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Compare-Android-Update.apk"
+      }
+    }
+  },
+  "bundle": {
+    "name": "MD_Tools-Android-Update.zip",
+    "bytes": 319999423,
+    "sha256": "f88d274ef0171c2b8d0294f541c781d1b949e7af6741dbd93ef9d3593a06d1f9",
+    "apps": 9,
+    "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Tools-Android-Update.zip"
+  },
+  "obtainium": {
+    "name": "MD_Tools-Obtainium.json",
+    "bytes": 6247,
+    "sha256": "fa510da196907268690302e9208a797fd431b93e5411de41137ee87ab5024824",
+    "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Tools-Obtainium.json"
+  }
+}
