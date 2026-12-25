@@ -1,0 +1,25 @@
+MD_Password — 商用利用・第三者ソフトウェア
+確認日：2026年12月26日
+
+無償で商用利用できる構成
+
+直接参照するNuGetはMicrosoft.Maui.Controls 10.0.130だけです。.NET 10.0.16、.NET MAUI、Microsoft.Extensions、AndroidX、Kotlin等の実際の推移依存関係について、使用版の許諾文と第三者通知を保存しています。追加の有料ライブラリ、広告SDK、解析SDKは導入していません。テンプレートのフォントは配布対象に指定していません。
+
+MIT・Apache 2.0・BSD系の条件では、著作権表示、許諾文、必要なNOTICE等を保持して無償で商用利用できます。アプリ独自のソースコードを公開する条件は、この構成からは確認されていません。第三者の権利や通知までアプリ独自の条件で置き換えることはできません。
+
+Windows版の条件
+
+Windows App SDK、Windows SDK、Win2D等のMicrosoft配布バイナリには別途再配布条件があります。Windowsアプリの主要機能に組み込んだオブジェクトコードの配布を認める条件で、追加ライセンス料やロイヤルティを必要とするライブラリを追加したものではありません。著作権表示の保持、Windows限定の部品を他のOSへ配布しないこと、Microsoftの推奨との誤認を避けること、配布者・外部利用者に元の許諾と同程度に保護する条件への同意を求めること等に従います。
+
+Win2D 1.4.0は、NuGetが指定するMicrosoft Win2D EULAの原文をWindows版に同梱します。現在のリポジトリのMIT表示だけで、この使用版バイナリの条件を置き換えていません。原文を添付しただけで、すべての配布上の義務が自動的に完了するわけではありません。公開する際は、ダウンロードページやインストーラー等の配布経路にも必要な条件を適用してください。
+
+原文と確認資料
+
+アプリの「第三者ソフトウェア通知」と、Windows版のlegalフォルダーに使用版の原文を同梱します。完全な一覧とSHA256はAllMake/commercial-review/MD_Password/dependencies.jsonにあります。使用パッケージの更新時は同じ条件とは限らないため再確認します。
+
+https://www.nuget.org/packages/Microsoft.Maui.Controls/10.0.130
+https://www.nuget.org/packages/Microsoft.WindowsAppSDK/1.8.260529003
+https://www.nuget.org/packages/Microsoft.Graphics.Win2D/1.4.0
+https://www.apache.org/licenses/LICENSE-2.0
+
+この説明はアプリ独自のソースコード、Samsung等の商標、利用者が取り込むデータに新たな再配布権を与えるものではありません。

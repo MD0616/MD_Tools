@@ -1,0 +1,25 @@
+{
+  "app": "MD_Password",
+  "version": "0.1.0",
+  "versionCode": 1,
+  "applicationId": "com.companyname.md_password",
+  "releaseTag": "v0.1.0-md-password",
+  "channel": "prerelease",
+  "status": "verified-preview-package",
+  "assets": [
+    {
+      "platform": "Windows-x64",
+      "name": "MD_Password-Windows-x64.zip",
+      "bytes": 66306600,
+      "sha256": "38f14f46a4aef5c9093f3de2289516d453b9a38e785fb048d7bab4757b6ca460"
+    },
+    {
+      "platform": "Android",
+      "name": "MD_Password-Android.apk",
+      "bytes": 29409383,
+      "sha256": "1b4439bf4c90633a4d7faa4a7ff203cc12b4b365470d70010d425362776b0e63",
+      "certificateSha256": "63fae4f6f78e0a899986ab7dc234d929c68ac3ea12345b7095b609726406b843",
+      "signing": "production"
+    }
+  ]
+}
