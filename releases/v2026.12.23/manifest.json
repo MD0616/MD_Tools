@@ -45,21 +45,21 @@
       ]
     },
     "MD_Kakeibo": {
-      "version": "1.1.2",
-      "versionCode": 10,
+      "version": "1.1.3",
+      "versionCode": 11,
       "applicationId": "com.companyname.md_kakeibo",
       "assets": [
         {
           "platform": "Windows-x64",
           "name": "MD_Kakeibo-Windows-x64.zip",
-          "bytes": 74290675,
-          "sha256": "cd4a92601c3b6bbcd88fdc8afd1050663c3b93dee874fee9256badf73a35e526"
+          "bytes": 74330937,
+          "sha256": "3e0ba74ba54cc9167ef5cbd54165eaa94bff17627ff35a305fe7be6e557066ca"
         },
         {
           "platform": "Android",
           "name": "MD_Kakeibo-Android.apk",
-          "bytes": 46249254,
-          "sha256": "f9fc7526ca13dbc4a5c4fbf0957d414669d6321346031c8554b0cdf7fa7ddb94",
+          "bytes": 46339366,
+          "sha256": "87cfb2c05b4285a66d7a69b757a932ba86c32b33a3b826b379ba977c0681e36c",
           "signing": "production",
           "certificateSha256": "63fae4f6f78e0a899986ab7dc234d929c68ac3ea12345b7095b609726406b843"
         }
@@ -205,5 +205,5 @@
       ]
     }
   },
-  "verifiedAt": "2026-12-23T16:01:03.402940+00:00"
+  "verifiedAt": "2026-12-25T15:36:47.384795+00:00"
 }

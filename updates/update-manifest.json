@@ -41,12 +41,12 @@
     },
     "MD_Kakeibo": {
       "applicationId": "com.companyname.md_kakeibo",
-      "version": "1.1.2",
-      "versionCode": 10,
+      "version": "1.1.3",
+      "versionCode": 11,
       "asset": {
         "name": "MD_Kakeibo-Android-Update.apk",
-        "bytes": 46245158,
-        "sha256": "4ffa0b2ba5c20a0ab880debdc27e25670856bd96f37d9d00c17f6350448fb151",
+        "bytes": 46335270,
+        "sha256": "3e2c4a66b0f95741255ceda1d5ec78fc47da3fc5b8bbfdb250533ce0e09b97fa",
         "certificateSha256": "a80831dda1092e1f4ab5ad8c773e8d8c12733ba0e7caa662adbce8c0cf0a6355",
         "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Kakeibo-Android-Update.apk"
       }
@@ -114,15 +114,15 @@
   },
   "bundle": {
     "name": "MD_Tools-Android-Update.zip",
-    "bytes": 320003519,
-    "sha256": "909feb2320897f6137f646a0db45bcde2a202b40be911cc1280edd810e1f4fb9",
+    "bytes": 320093631,
+    "sha256": "f71b8050bb5147bcdee406903da341956977a9b690ca41d4820d634d394e8d1b",
     "apps": 9,
     "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Tools-Android-Update.zip"
   },
   "obtainium": {
     "name": "MD_Tools-Obtainium.json",
     "bytes": 6247,
-    "sha256": "4e0828391e55e5b6ee53c1600f4cbccb8a8bf7d0a3f487fb3b903593fbc28503",
+    "sha256": "9924d9df12860405646a4681710d2b5a24d8914d0f82d11238d0c7bbc8cb2b6f",
     "url": "https://github.com/MD0616/MD_Tools/releases/latest/download/MD_Tools-Obtainium.json"
   }
 }
