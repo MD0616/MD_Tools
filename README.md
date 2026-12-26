@@ -41,7 +41,7 @@
 
 ## 初期プレビュー
 
-[MD_Password 0.1.0](apps/MD_Password/README.md)：活動名・ペンネーム別のパスワード保管庫です。[専用の配布ページ](https://github.com/MD0616/MD_Tools/releases/tag/v0.1.0-md-password)にWindows版・Android版を置いています。他のアプリの安定版とは別扱いです。実際の認証情報を移す前に、架空の登録でバックアップと復元を確認してください。Samsungの`.spass`は直接取り込めません。
+[MD_Password 0.2.0](apps/MD_Password/README.md)：活動名・ペンネーム別のパスワード保管庫です。[専用の配布ページ](https://github.com/MD0616/MD_Tools/releases/tag/v0.2.0-md-password)にWindows版・Android版を置いています。他のアプリの安定版とは別扱いです。実際の認証情報を移す前に、架空の登録でバックアップと復元を確認してください。Samsungの`.spass`は直接取り込めません。
 
 ## ファイルの選び方
 
