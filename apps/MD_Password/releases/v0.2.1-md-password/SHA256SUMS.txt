@@ -1,0 +1,3 @@
+eee63e37a4958b092feabf10eb1a0fafae5bf22ebd04437ec79730f026e08a08  MD_Password-Windows-x64.zip
+681880e81a531fb716d4b0c189d1254c921cbdc253d2caa255cc87a4edf4aa37  MD_Password-Android.apk
+67a2f2cef8af42460186adef2c23b1f3c4570f0a4dcbf9e40acd97ed06967ab0  manifest.json

@@ -2,9 +2,9 @@
 
 サイトやアプリのID・パスワードを、活動名・ペンネームごとに整理する、無料・広告なしのアプリです。スマートフォンとWindowsで同じ暗号化バックアップを扱えます。
 
-**プレビュー：0.2.0 / Android code 2。** 実際の認証情報を移す前に、架空の登録で保存・バックアップ・別端末での復元を確かめてください。外部のセキュリティ監査を受けた製品ではありません。
+**プレビュー：0.2.1 / Android code 3。** 実際の認証情報を移す前に、架空の登録で保存・バックアップ・別端末での復元を確かめてください。外部のセキュリティ監査を受けた製品ではありません。
 
-[このプレビューの配布ページ](https://github.com/MD0616/MD_Tools/releases/tag/v0.2.0-md-password) ・ [Windows x64 ZIP](https://github.com/MD0616/MD_Tools/releases/download/v0.2.0-md-password/MD_Password-Windows-x64.zip) ・ [Android APK](https://github.com/MD0616/MD_Tools/releases/download/v0.2.0-md-password/MD_Password-Android.apk)
+[このプレビューの配布ページ](https://github.com/MD0616/MD_Tools/releases/tag/v0.2.1-md-password) ・ [Windows x64 ZIP](https://github.com/MD0616/MD_Tools/releases/download/v0.2.1-md-password/MD_Password-Windows-x64.zip) ・ [Android APK](https://github.com/MD0616/MD_Tools/releases/download/v0.2.1-md-password/MD_Password-Android.apk)
 
 Android 10以降、Windows x64に対応します。Windowsでは.NET 10 Desktop Runtime 10.0.16が必要です。このプレビューは他のMDアプリの安定版とは別のリリースです。
 
@@ -20,8 +20,11 @@ Android 10以降、Windows x64に対応します。Windowsでは.NET 10 Desktop 
 - 選んだ保存先への暗号化バックアップと、別端末への取り込み・復元
 - 画面切り替え後5分以内の解除保持、選べる自動ロック、短時間表示・コピー、ライト・ダーク配色
 - 事前に発行した復旧コードで、新しいマスターパスワードへ切り替えて復旧
+- 初回作成・既存保管庫の解除・バックアップ復元を分けた案内。元ファイルを保持する新規作成
 
 ## 最初にすること
+
+共通の初期パスワードはありません。「新規セットアップ」で自分が使う15文字以上のパスワードを決めます。「既存の保管庫を開く」と表示され、設定した覚えがない場合は「初めて使う・設定した覚えがない」から、元のファイルを退避して空の保管庫を作る方法を選べます。古い内容は自動で移らず、元のファイルには以前のパスワードか設定済み復旧コードが必要です。
 
 1. マスターパスワードを決め、スマートフォンとは別の安全な方法でも保管します。
 2. 架空のアカウントを1件登録します。
@@ -35,7 +38,7 @@ Android 10以降、Windows x64に対応します。Windowsでは.NET 10 Desktop 
 
 復旧コードは先に設定し、スマートフォン以外にも保管してください。質問メモはロック中にも見えるため、答え・パスワード・コードを書きません。質問の答えだけで解除する機能ではありません。**0.2で保存した保管庫は0.1では開けないため、PCとスマートフォンの両方を更新してください。**
 
-Samsung Wallet / Samsung Passの`.spass`は直接取り込めません。Samsungの保管庫へ自動接続する機能もありません。手元の対応するExcel・CSVと、Samsung側で扱う情報を分けて確認してください。
+Samsung Wallet / Samsung Passの`.spass`は直接取り込めません。日本のS26からMD_Passwordへ全件を渡すCSV出力・直接連携の公式手順は、確認した情報では見つかっていません。SamsungクラウドやWindowsブラウザーの同期・自動入力はSamsung内での利用です。SPASSの情報をこのアプリへ一括移行済みとは扱わず、Samsung側のデータを保持してください。[一括移行についてのFAQ](GUIDE.md#samsung-wallet--passの一括移行について)
 
 Androidは画面キャプチャを抑止します。Windowsも対応環境でキャプチャ除外を要求するため、画面が画像に写らない場合があります。
 
